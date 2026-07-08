@@ -1,0 +1,10 @@
+canonical_identifier: bkk:krp/KR6t0109/bkk/v1/markers/74
+seq: 74
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: T_0470a19}
+  - {type: paragraph-break, offset: 0, content: '', id: KR6t0109_T_073-0467b03.p.73_end, role: close}
+  - {type: line-break, offset: 0, content: '', id: T_0470a20}
+  back: []
+hash: sha256:63f67ffe6fd06924a8c98b26331ad314342c0f6a10c437723a98505b62f127a8

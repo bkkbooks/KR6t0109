@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6t0109/t/v1/juan/74
+seq: 74
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 行林第七十四
+  hash: sha256:0f53643177244848103793f12152c40dfc977ca02c4325a07cc52e6ae7f58338
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6t0109_T_073-0467b02.h.73}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6t0109_T_074-0470a20.h.74, level: 2, head_text: 行林第七十四}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6t0109_T_074-0470a20.h.74}
+metadata:
+  title: 行林抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0109.xml
+hash: sha256:de3a3ead2bab0864d7ecf740f2f46cf0bf081fbb6c9230c9490f92b2722bd3f4
