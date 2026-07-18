@@ -1008,6 +1008,7 @@ markers:
   - {type: punctuation, offset: 2839, content: 。, id: ''}
   - {type: 'tls:seg', offset: 2839, content: '', id: KR6t0109_T_001-0001a05.s180}
   - {type: punctuation, offset: 2842, content: (, id: ''}
+  - {type: voice, offset: 2842, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 2843, content: ), id: ''}
   - {type: punctuation, offset: 2845, content: ･, id: ''}
   - {type: punctuation, offset: 2847, content: ･, id: ''}
@@ -5241,4 +5242,4 @@ markers:
   - {type: indent, offset: 14901, content: 　, id: ''}
   - {type: indent, offset: 14901, content: 　, id: ''}
   back: []
-hash: sha256:ae841711ed2538eb95713334a55acf1eb4359c6b65e99397c003ed96f8987bb8
+hash: sha256:359e0d04dcfc4b4ea30bce9a4b86ca63f1c07ec287ec00109d679a9d4ae78483

@@ -15,8 +15,10 @@ markers:
   - {type: punctuation, offset: 15, content: 。, id: ''}
   - {type: 'tls:seg', offset: 15, content: '', id: KR6t0109_T_069-0442a06.s2}
   - {type: punctuation, offset: 20, content: (, id: ''}
+  - {type: voice, offset: 20, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 24, content: ), id: ''}
   - {type: punctuation, offset: 29, content: (, id: ''}
+  - {type: voice, offset: 29, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 31, content: ), id: ''}
   - {type: line-break, offset: 31, content: '', id: T_0442a08}
   - {type: line-break, offset: 34, content: '', id: T_0442a09}
@@ -726,4 +728,4 @@ markers:
   - {type: indent, offset: 2035, content: 　, id: ''}
   - {type: substitution, offset: 2038, original: 鷄, replacement: 雞, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19847}}
   back: []
-hash: sha256:babd7d7a9bc6facae48ebf953689044a2785227c09e71764b61862ddee5d6435
+hash: sha256:f0a745e6ac1f045b6be9a368b95ed678622ce6b2190277f935ea8bf956883eb6
